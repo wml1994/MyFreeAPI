@@ -57,7 +57,7 @@ const UNLISTED_PLATFORMS = new Set<string>([]);
 // user-configured 'custom' platform remain.
 const PLATFORMS = [
   'zhipu', 'modelscope', 'siliconflow', 'siliconflowcn',
-  'qianfan', 'volcengine', 'longcat', 'xfyun', 'qiniu', 'antdigital', 'teleai', 'scnet', 'xfmaas', 'tokenhub', 'bailian',
+  'qianfan', 'volcengine', 'longcat', 'xfyun', 'qiniu', 'antdigital', 'teleai', 'scnet', 'xfmaas', 'tokenhub', 'bailian', 'ecloud-moma',
   'ollama', 'muse', 'custom',
 ] as const;
 

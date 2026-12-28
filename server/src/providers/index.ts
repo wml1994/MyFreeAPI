@@ -217,6 +217,20 @@ register(new OpenAICompatProvider({
   baseUrl: 'https://dashscope.aliyuncs.com/compatible-mode/v1',
 }));
 
+// China Mobile Cloud MoMA (移动云 MoMA) — OpenAI-compatible
+// https://moma.cmecloud.cn/v1, Bearer API key. New-user free quota
+// 25M tokens claimed 2026-12-28, valid to 2027-01-27, rate limit
+// 3000 tokens/min, stop-when-exhausted on. ONLY the 16 self-operated
+// (移动云) models draw on the free quota; partner/confidential models
+// may bill — do not seed or route them. Seeded ids are the subset of
+// the 16 verified present in GET /models 2026-12-28; rows seeded by
+// migration 20261228_000001.
+register(new OpenAICompatProvider({
+  platform: 'ecloud-moma',
+  name: '移动云MoMA',
+  baseUrl: 'https://moma.cmecloud.cn/v1',
+}));
+
 // Ollama Cloud — OpenAI-compatible. Free plan: 1 concurrent model, 5h session
 // caps, GPU-time-based quota (not per-token). Many catalog models on the
 // /v1/models list are subscription-only — Free returns 403 with an explicit

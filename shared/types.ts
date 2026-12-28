@@ -125,6 +125,10 @@ export type Platform =
   // its own region. Model ids are the standard Bailian roster (qwen-plus,
   // deepseek-v3.2, ...).
   | 'bailian'
+  // China Mobile Cloud MoMA (移动云 MoMA) — OpenAI-compatible
+  // (https://moma.cmecloud.cn/v1), Bearer key. Free 25M tokens to
+  // 2027-01-27, 3000 tokens/min, self-operated models only.
+  | 'ecloud-moma'
   // Ollama Cloud — OpenAI-compatible subscription cloud endpoint
   // (https://ollama.com/v1). Free plan: 1 concurrent model, 5h session caps,
   // GPU-time-based quota; catalog rows are filtered to confirmed-Free entries.

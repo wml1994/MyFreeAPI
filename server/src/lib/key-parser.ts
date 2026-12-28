@@ -78,6 +78,8 @@ export const PREFIX_MAP: Record<string, string> = {
   DASHSCOPE_: 'bailian',
   BAILIAN_: 'bailian',
   ALIYUN_: 'bailian',
+  ECLOUD_MOMA_: 'ecloud-moma',
+  MOMA_: 'ecloud-moma',
   OLLAMA_: 'ollama',
   OLLAMA_CLOUD_: 'ollama',
 };
@@ -122,6 +124,9 @@ export const AUTH_JSON_PROVIDER_MAP: Record<string, string> = {
   aliyun: 'bailian',
   'dashscope.aliyuncs.com': 'bailian',
   'maas.aliyuncs.com': 'bailian',
+  'ecloud-moma': 'ecloud-moma',
+  moma: 'ecloud-moma',
+  'moma.cmecloud.cn': 'ecloud-moma',
   siliconflowcn: 'siliconflowcn',
   'siliconflow-cn': 'siliconflowcn',
   'api.siliconflow.cn': 'siliconflowcn',

@@ -54,6 +54,7 @@ export const PLATFORMS: { value: Platform; label: string; url: string; keyless?:
   { value: 'xfmaas', label: '讯飞星辰 MaaS (free spark-x2.6，当前 403 恢复前勿作兜底)', url: 'https://xingchen.xfyun.cn' },
   { value: 'tokenhub', label: '腾讯云 TokenHub (免费额度至 2027-12-18)', url: 'https://tokenhub.tencentmaas.com' },
   { value: 'bailian', label: '阿里云百炼 (OpenAI 兼容，Key 与地域绑定 cn-beijing)', url: 'https://bailian.console.aliyun.com/cn-beijing/model/settings/api-key' },
+  { value: 'ecloud-moma', label: '移动云 MoMA (免费2500万至2027-01-27，限流3000/min，仅自营模型)', url: 'https://ecloud.10086.cn' },
   { value: 'ollama', label: 'Ollama Cloud', url: 'https://ollama.com/settings/keys' },
 ]
 

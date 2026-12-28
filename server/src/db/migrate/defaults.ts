@@ -71,6 +71,7 @@ import * as addTokenhubProvider from '../migrations/20261221_000006_add_tokenhub
 import * as addSiliconflowcnProvider from '../migrations/20261221_000007_add_siliconflowcn_provider.js';
 import * as addBailianProvider from '../migrations/20261221_000008_add_bailian_provider.js';
 import * as addBailianFreeQuotaModels from '../migrations/20261225_000001_add_bailian_free_quota_models.js';
+import * as addEcloudMomaProvider from '../migrations/20261228_000001_add_ecloud_moma_provider.js';
 
 export interface MigrationModule {
   up(db: Db): void;
@@ -153,6 +154,7 @@ export const ADD_TOKENHUB_PROVIDER_FILENAME = '20261221_000006_add_tokenhub_prov
 export const ADD_SILICONFLOWCN_PROVIDER_FILENAME = '20261221_000007_add_siliconflowcn_provider.ts';
 export const ADD_BAILIAN_PROVIDER_FILENAME = '20261221_000008_add_bailian_provider.ts';
 export const ADD_BAILIAN_FREE_QUOTA_MODELS_FILENAME = '20261225_000001_add_bailian_free_quota_models.ts';
+export const ADD_ECLOUD_MOMA_PROVIDER_FILENAME = '20261228_000001_add_ecloud_moma_provider.ts';
 
 export const DEFAULT_MIGRATIONS: readonly DefaultMigration[] = [
   { filename: LEGACY_BASELINE_FILENAME, module: legacyBaseline },
@@ -227,4 +229,5 @@ export const DEFAULT_MIGRATIONS: readonly DefaultMigration[] = [
   { filename: ADD_SILICONFLOWCN_PROVIDER_FILENAME, module: addSiliconflowcnProvider },
   { filename: ADD_BAILIAN_PROVIDER_FILENAME, module: addBailianProvider },
   { filename: ADD_BAILIAN_FREE_QUOTA_MODELS_FILENAME, module: addBailianFreeQuotaModels },
+  { filename: ADD_ECLOUD_MOMA_PROVIDER_FILENAME, module: addEcloudMomaProvider },
 ];

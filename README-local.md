@@ -106,6 +106,14 @@ upsert 并覆盖密钥（server/src/services/declarative-config.ts），所以�
 DashScope key 必须写进 config 后重启；只在 Keys 页 UI 里替换，重启会被
 占位值回写覆盖。种子模型分两批迁移：20261221_000008（通用目录）与
 20261225_000001（免费额度 qwen4-max 等）。
+移动云 MoMA 同为本地新增提供方：密钥页选 移动云MoMA 填 API Key
+（Base URL `https://moma.cmecloud.cn/v1`，Bearer。新用户免费2500万
+tokens，2026-12-28领取、2027-01-27到期，用完即停，限流3000
+tokens/min。仅16个移动云自营模型走免费额度，合作/机密模型可能
+扣费勿用；种子为其中2026-12-28实测在 /models 的子集
+`deepseek-v4.1-flash-1017`、`glm-5.3`、`glm-5.3-flash`、`glm-5.2`、
+`glm-5.1`、`minimax-m2.5`、九天系列4个。导入 .env 时识别
+`ECLOUD_MOMA_API_KEY` / `MOMA_API_KEY` 前缀）。
 
 已连接服务方（以 `config/muse-gateway.json` 为准，2026-12-25 起收敛为
 10 个 muse 模型，见下「路由顺序」）+ bailian（keys 里目前是占位 key，
